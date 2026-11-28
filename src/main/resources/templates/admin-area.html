@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Administrator Area')}"></head>
+<body>
+<div class="app-shell">
+    <div th:replace="~{fragments/sidebar :: sidebar('')}"></div>
+    <div class="app-content">
+        <div th:replace="~{fragments/navbar :: navbar}"></div>
+        <main class="page-content">
+            <section class="page-heading">
+                <div>
+                    <p class="eyebrow">Administrator</p>
+                    <h2>Administrator Area</h2>
+                    <p>This page is used to verify role-based authorization. Only ADMIN accounts can open it.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+</body>
+</html>

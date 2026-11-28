@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<aside class="sidebar" th:fragment="sidebar(activePage)">
+    <div class="brand">
+        <div class="brand-mark">G</div>
+        <div>
+            <strong>Gym Manager</strong>
+            <span>CS3809 Project</span>
+        </div>
+    </div>
+
+    <nav class="nav-list">
+        <a th:href="@{/dashboard}" th:classappend="${activePage == 'dashboard'} ? ' active' : ''">Dashboard</a>
+        <a th:href="@{/members}" th:classappend="${activePage == 'members'} ? ' active' : ''">Members</a>
+        <a th:href="@{/plans}" th:classappend="${activePage == 'plans'} ? ' active' : ''">Membership Plans</a>
+        <a th:href="@{/subscriptions}" th:classappend="${activePage == 'subscriptions'} ? ' active' : ''">Subscriptions</a>
+        <a th:href="@{/payments}" th:classappend="${activePage == 'payments'} ? ' active' : ''">Payments</a>
+        <a th:href="@{/attendance}" th:classappend="${activePage == 'attendance'} ? ' active' : ''">Attendance</a>
+    </nav>
+
+    <form class="logout-form" th:action="@{/logout}" method="post">
+        <button type="submit">Logout</button>
+    </form>
+</aside>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<header class="topbar" th:fragment="navbar">
+    <div>
+        <h1 class="topbar-title">Gym Management System</h1>
+        <p class="topbar-subtitle">Staff Portal</p>
+    </div>
+    <div class="user-box">
+        <div class="user-avatar" th:text="${#strings.isEmpty(currentUserName) ? 'U' : #strings.substring(currentUserName, 0, 1)}">U</div>
+        <div>
+            <strong th:text="${currentUserName}">User</strong>
+            <span th:text="${currentUserRole}">ROLE</span>
+        </div>
+    </div>
+</header>
+</body>
+</html>

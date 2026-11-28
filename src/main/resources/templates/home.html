@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Home')}"></head>
+<body>
+<div class="app-shell">
+    <div th:replace="~{fragments/sidebar :: sidebar('home')}"></div>
+
+    <div class="app-content">
+        <div th:replace="~{fragments/navbar :: navbar}"></div>
+
+        <main class="page-content">
+            <section class="page-heading">
+                <div>
+                    <p class="eyebrow">Welcome</p>
+                    <h2 th:text="${currentUserName}">Staff User</h2>
+                    <p>This is the shared application layout. Project modules are added in the next development stages.</p>
+                </div>
+            </section>
+
+            <section class="info-grid">
+                <article class="info-card">
+                    <span class="card-label">Current Role</span>
+                    <strong th:text="${currentUserRole}">ROLE</strong>
+                    <p>Access is controlled by Spring Security.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-label">Database</span>
+                    <strong>MySQL</strong>
+                    <p>User accounts are loaded from the users table.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-label">Status</span>
+                    <strong>Authentication Ready</strong>
+                    <p>Login, logout and role authorization are active.</p>
+                </article>
+            </section>
+        </main>
+    </div>
+</div>
+</body>
+</html>
